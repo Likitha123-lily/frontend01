@@ -199,4 +199,14 @@ Fundamental commands
 Used daily in real project commands
 11. git log -> view commit history
 12. git merge -> merge another branch
+13. gir fetch ->Download updates without merge
+14. git switch -> modern branch switching
+15. git stash -> Save uncommited changes
+16. git stash pop -> Restore stashed work
+17. git reset -> Undo staged/commited changes
+18. git rm ->Remove a file
+19. git mv -> Rename/move a file
+20. git diff -> See the difference btn versions
+
+
 
